@@ -1,0 +1,22 @@
+.about-banner {
+  background: linear-gradient(135deg,#6c63ff,#8b5cf6);
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.about-content {
+  display: flex;
+  gap: 20px;
+  padding: 50px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  width: 300px;
+  padding: 25px;
+  border-radius: 15px;
+  background: white;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
