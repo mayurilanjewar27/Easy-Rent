@@ -10,21 +10,21 @@ function About() {
 
       <div className="about-content">
         <div className="card">
-          <h2>🎯 Our Mission</h2>
+          <h2> Our Mission</h2>
           <p>
             To make renting homes simple, transparent, and affordable for everyone.
           </p>
         </div>
 
         <div className="card">
-          <h2>🚀 Our Vision</h2>
+          <h2>Our Vision</h2>
           <p>
             To become India's most trusted online rental property platform.
           </p>
         </div>
 
         <div className="card">
-          <h2>⭐ Why Choose Us?</h2>
+          <h2> Why Choose Us?</h2>
           <p>
             Verified listings, affordable pricing, and easy booking process.
           </p>
