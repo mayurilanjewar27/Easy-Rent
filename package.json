@@ -1,4 +1,7 @@
 {
+  "scripts": {
+    "build": "npm --prefix Easyrent install && npm --prefix Easyrent run build"
+  },
   "dependencies": {
     "react-router-dom": "^7.17.0"
   }
