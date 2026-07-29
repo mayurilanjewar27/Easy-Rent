@@ -1,0 +1,9 @@
+[build]
+  base = "."
+  publish = "Easyrent/dist"
+  command = "npm --prefix Easyrent install && npm --prefix Easyrent run build"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
